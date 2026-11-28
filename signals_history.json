@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "ESPUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1795906800000,
+    "detected_at_utc": "2026-11-28T23:52:57+00:00",
+    "price_at_signal": 0.06853,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "ENAUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1795906800000,
@@ -346,10 +357,10 @@
     "bar_time_entry": 1795892400000,
     "detected_at_utc": "2026-11-28T19:52:49+00:00",
     "price_at_signal": 6.02,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 6.05,
+    "evaluated_at": "2026-11-28T23:52:57+00:00"
   },
   {
     "symbol": "YBUSDT",
@@ -3287,16 +3298,5 @@
     "outcome": "miss",
     "price_after": 0.0726,
     "evaluated_at": "2026-11-28T03:07:51+00:00"
-  },
-  {
-    "symbol": "ERAUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1795816800000,
-    "detected_at_utc": "2026-11-27T22:52:58+00:00",
-    "price_at_signal": 0.0745,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.0732,
-    "evaluated_at": "2026-11-28T02:52:58+00:00"
   }
 ]

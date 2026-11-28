@@ -1,5 +1,71 @@
 [
   {
+    "symbol": "WLDUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1795903200000,
+    "detected_at_utc": "2026-11-28T22:37:41+00:00",
+    "price_at_signal": 0.2403,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "DASHUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1795903200000,
+    "detected_at_utc": "2026-11-28T22:37:41+00:00",
+    "price_at_signal": 35.58,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "LDOUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1795903200000,
+    "detected_at_utc": "2026-11-28T22:37:41+00:00",
+    "price_at_signal": 0.2369,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "STRKUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1795903200000,
+    "detected_at_utc": "2026-11-28T22:37:41+00:00",
+    "price_at_signal": 0.03051,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "PNUTUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1795903200000,
+    "detected_at_utc": "2026-11-28T22:37:41+00:00",
+    "price_at_signal": 0.0259,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "KATUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1795903200000,
+    "detected_at_utc": "2026-11-28T22:37:41+00:00",
+    "price_at_signal": 0.00294,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "ASTERUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1795903200000,
@@ -280,10 +346,10 @@
     "bar_time_entry": 1795888800000,
     "detected_at_utc": "2026-11-28T18:22:44+00:00",
     "price_at_signal": 4.519e-05,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 4.436e-05,
+    "evaluated_at": "2026-11-28T22:37:41+00:00"
   },
   {
     "symbol": "ATMUSDT",
@@ -291,10 +357,10 @@
     "bar_time_entry": 1795888800000,
     "detected_at_utc": "2026-11-28T18:22:44+00:00",
     "price_at_signal": 0.802,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.777,
+    "evaluated_at": "2026-11-28T22:37:41+00:00"
   },
   {
     "symbol": "GENIUSUSDT",
@@ -302,10 +368,10 @@
     "bar_time_entry": 1795888800000,
     "detected_at_utc": "2026-11-28T18:22:44+00:00",
     "price_at_signal": 0.2506,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.2495,
+    "evaluated_at": "2026-11-28T22:37:41+00:00"
   },
   {
     "symbol": "GUNUSDT",
@@ -3232,71 +3298,5 @@
     "outcome": "miss",
     "price_after": 0.02314,
     "evaluated_at": "2026-11-28T02:22:49+00:00"
-  },
-  {
-    "symbol": "TRUMPUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1795813200000,
-    "detected_at_utc": "2026-11-27T21:52:53+00:00",
-    "price_at_signal": 0.873,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 0.882,
-    "evaluated_at": "2026-11-28T02:07:50+00:00"
-  },
-  {
-    "symbol": "TAOUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1795813200000,
-    "detected_at_utc": "2026-11-27T21:07:51+00:00",
-    "price_at_signal": 188.3,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 188.5,
-    "evaluated_at": "2026-11-28T01:07:56+00:00"
-  },
-  {
-    "symbol": "ETHFIUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1795813200000,
-    "detected_at_utc": "2026-11-27T21:07:51+00:00",
-    "price_at_signal": 0.4342,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 0.4359,
-    "evaluated_at": "2026-11-28T01:07:56+00:00"
-  },
-  {
-    "symbol": "LDOUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1795813200000,
-    "detected_at_utc": "2026-11-27T21:07:51+00:00",
-    "price_at_signal": 0.2374,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.237,
-    "evaluated_at": "2026-11-28T01:07:56+00:00"
-  },
-  {
-    "symbol": "LAYERUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1795813200000,
-    "detected_at_utc": "2026-11-27T21:07:51+00:00",
-    "price_at_signal": 0.0484,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 0.0486,
-    "evaluated_at": "2026-11-28T01:07:56+00:00"
-  },
-  {
-    "symbol": "NEIROUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1795813200000,
-    "detected_at_utc": "2026-11-27T21:07:51+00:00",
-    "price_at_signal": 4.746e-05,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 4.736e-05,
-    "evaluated_at": "2026-11-28T01:07:56+00:00"
   }
 ]

@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "AMDBUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1795874400000,
+    "detected_at_utc": "2026-11-28T14:22:56+00:00",
+    "price_at_signal": 419.67,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "ASTERUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1795874400000,
@@ -434,10 +445,10 @@
     "bar_time_entry": 1795860000000,
     "detected_at_utc": "2026-11-28T10:22:46+00:00",
     "price_at_signal": 0.02434,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.02485,
+    "evaluated_at": "2026-11-28T14:22:56+00:00"
   },
   {
     "symbol": "LISTAUSDT",
@@ -445,10 +456,10 @@
     "bar_time_entry": 1795860000000,
     "detected_at_utc": "2026-11-28T10:22:46+00:00",
     "price_at_signal": 0.0914,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.0949,
+    "evaluated_at": "2026-11-28T14:22:56+00:00"
   },
   {
     "symbol": "NEARUSDT",
@@ -456,10 +467,10 @@
     "bar_time_entry": 1795860000000,
     "detected_at_utc": "2026-11-28T10:07:56+00:00",
     "price_at_signal": 3.002,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 2.963,
+    "evaluated_at": "2026-11-28T14:22:56+00:00"
   },
   {
     "symbol": "TLMUSDT",
@@ -467,10 +478,10 @@
     "bar_time_entry": 1795860000000,
     "detected_at_utc": "2026-11-28T10:07:56+00:00",
     "price_at_signal": 0.001012,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.000923,
+    "evaluated_at": "2026-11-28T14:22:56+00:00"
   },
   {
     "symbol": "SEIUSDT",
@@ -478,10 +489,10 @@
     "bar_time_entry": 1795860000000,
     "detected_at_utc": "2026-11-28T10:07:56+00:00",
     "price_at_signal": 0.03781,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.03797,
+    "evaluated_at": "2026-11-28T14:22:56+00:00"
   },
   {
     "symbol": "BFUSDUSDT",
@@ -489,10 +500,10 @@
     "bar_time_entry": 1795860000000,
     "detected_at_utc": "2026-11-28T10:07:56+00:00",
     "price_at_signal": 0.9996,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.9996,
+    "evaluated_at": "2026-11-28T14:22:56+00:00"
   },
   {
     "symbol": "SPKUSDT",
@@ -500,10 +511,10 @@
     "bar_time_entry": 1795860000000,
     "detected_at_utc": "2026-11-28T10:07:56+00:00",
     "price_at_signal": 0.012603,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.012751,
+    "evaluated_at": "2026-11-28T14:22:56+00:00"
   },
   {
     "symbol": "TFUELUSDT",
@@ -511,10 +522,10 @@
     "bar_time_entry": 1795860000000,
     "detected_at_utc": "2026-11-28T10:07:56+00:00",
     "price_at_signal": 0.00721,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.00701,
+    "evaluated_at": "2026-11-28T14:22:56+00:00"
   },
   {
     "symbol": "SHELLUSDT",
@@ -522,10 +533,10 @@
     "bar_time_entry": 1795860000000,
     "detected_at_utc": "2026-11-28T10:07:56+00:00",
     "price_at_signal": 0.02735,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.02748,
+    "evaluated_at": "2026-11-28T14:22:56+00:00"
   },
   {
     "symbol": "PUMPUSDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "miss",
     "price_after": 0.03447,
-    "evaluated_at": "2026-11-27T22:07:53+00:00"
-  },
-  {
-    "symbol": "BMTUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1795802400000,
-    "detected_at_utc": "2026-11-27T18:07:52+00:00",
-    "price_at_signal": 0.01822,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.01812,
     "evaluated_at": "2026-11-27T22:07:53+00:00"
   }
 ]

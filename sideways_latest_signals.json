@@ -1,73 +1,30 @@
 {
-  "scanned_at_utc": "2026-11-29T16:51:52+00:00",
+  "scanned_at_utc": "2026-11-29T23:54:58+00:00",
   "timeframe": "2h",
-  "symbols_scanned": 190,
+  "symbols_scanned": 200,
   "symbols_errored": 0,
-  "ut_buy_count": 3,
-  "passed_count": 2,
+  "ut_buy_count": 1,
+  "passed_count": 0,
   "filtered_count": 1,
-  "passed_signals": [
-    {
-      "symbol": "ATOMUSDT",
-      "ut_signal": "buy",
-      "ut_trend": "up",
-      "last_close": 1.16,
-      "bar_time": 1795968000000,
-      "adx": 39.23,
-      "chop": 37.05,
-      "bb_width_pctl": 67.0,
-      "range_pct": 10.79,
-      "votes": {
-        "adx_low": false,
-        "chop_high": false,
-        "bb_squeeze": false
-      },
-      "vote_count": 0,
-      "range_high": 1.252,
-      "breakout": false,
-      "was_sideways": false,
-      "is_sideways": false
-    },
-    {
-      "symbol": "TRXUSDT",
-      "ut_signal": "buy",
-      "ut_trend": "up",
-      "last_close": 0.2998,
-      "bar_time": 1795968000000,
-      "adx": 46.38,
-      "chop": 51.22,
-      "bb_width_pctl": 14.0,
-      "range_pct": 3.27,
-      "votes": {
-        "adx_low": false,
-        "chop_high": false,
-        "bb_squeeze": true
-      },
-      "vote_count": 1,
-      "range_high": 0.3065,
-      "breakout": false,
-      "was_sideways": false,
-      "is_sideways": false
-    }
-  ],
+  "passed_signals": [],
   "filtered_signals": [
     {
-      "symbol": "SPCXBUSDT",
+      "symbol": "SOXSBUSDT",
       "ut_signal": "buy",
       "ut_trend": "up",
-      "last_close": 133.5,
-      "bar_time": 1795968000000,
-      "adx": 8.47,
-      "chop": 54.84,
-      "bb_width_pctl": 15.0,
-      "range_pct": 3.81,
+      "last_close": 54.16,
+      "bar_time": 1795989600000,
+      "adx": 11.83,
+      "chop": 50.77,
+      "bb_width_pctl": 12.0,
+      "range_pct": 20.59,
       "votes": {
         "adx_low": true,
         "chop_high": false,
         "bb_squeeze": true
       },
       "vote_count": 2,
-      "range_high": 134.3,
+      "range_high": 62.3,
       "breakout": false,
       "was_sideways": true,
       "is_sideways": true

@@ -1,5 +1,27 @@
 [
   {
+    "symbol": "METUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1795964400000,
+    "detected_at_utc": "2026-11-29T15:52:42+00:00",
+    "price_at_signal": 0.1655,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "\u725b\u6765USDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1795964400000,
+    "detected_at_utc": "2026-11-29T15:52:42+00:00",
+    "price_at_signal": 0.0462,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "RLUSDUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1795964400000,
@@ -1523,10 +1545,10 @@
     "bar_time_entry": 1795950000000,
     "detected_at_utc": "2026-11-29T11:52:42+00:00",
     "price_at_signal": 1.054,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 1.098,
+    "evaluated_at": "2026-11-29T15:52:42+00:00"
   },
   {
     "symbol": "ONEUSDT",
@@ -3276,27 +3298,5 @@
     "outcome": null,
     "price_after": null,
     "evaluated_at": null
-  },
-  {
-    "symbol": "XECUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1795914000000,
-    "detected_at_utc": "2026-11-29T01:52:45+00:00",
-    "price_at_signal": 5.1e-06,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 5.04e-06,
-    "evaluated_at": "2026-11-29T05:52:48+00:00"
-  },
-  {
-    "symbol": "PEOPLEUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1795914000000,
-    "detected_at_utc": "2026-11-29T01:37:43+00:00",
-    "price_at_signal": 0.00482,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.00482,
-    "evaluated_at": "2026-11-29T05:52:48+00:00"
   }
 ]

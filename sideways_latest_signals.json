@@ -1,30 +1,115 @@
 {
-  "scanned_at_utc": "2026-11-29T23:54:58+00:00",
+  "scanned_at_utc": "2026-11-30T07:41:28+00:00",
   "timeframe": "2h",
-  "symbols_scanned": 200,
+  "symbols_scanned": 216,
   "symbols_errored": 0,
-  "ut_buy_count": 1,
-  "passed_count": 0,
-  "filtered_count": 1,
-  "passed_signals": [],
-  "filtered_signals": [
+  "ut_buy_count": 5,
+  "passed_count": 3,
+  "filtered_count": 2,
+  "passed_signals": [
     {
-      "symbol": "SOXSBUSDT",
+      "symbol": "DODOUSDT",
       "ut_signal": "buy",
       "ut_trend": "up",
-      "last_close": 54.16,
-      "bar_time": 1795989600000,
-      "adx": 11.83,
-      "chop": 50.77,
-      "bb_width_pctl": 12.0,
-      "range_pct": 20.59,
+      "last_close": 0.04052,
+      "bar_time": 1796018400000,
+      "adx": 22.34,
+      "chop": 43.56,
+      "bb_width_pctl": 51.0,
+      "range_pct": 12.58,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 0.04261,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "MORPHOUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 1.549,
+      "bar_time": 1796018400000,
+      "adx": 37.52,
+      "chop": 52.64,
+      "bb_width_pctl": 39.0,
+      "range_pct": 9.75,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 1.65,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "OPENUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 0.0759,
+      "bar_time": 1796018400000,
+      "adx": 27.11,
+      "chop": 56.22,
+      "bb_width_pctl": 13.0,
+      "range_pct": 11.84,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": true
+      },
+      "vote_count": 1,
+      "range_high": 0.0817,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    }
+  ],
+  "filtered_signals": [
+    {
+      "symbol": "ENAUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 0.1014,
+      "bar_time": 1796018400000,
+      "adx": 17.78,
+      "chop": 58.86,
+      "bb_width_pctl": 2.0,
+      "range_pct": 8.76,
       "votes": {
         "adx_low": true,
         "chop_high": false,
         "bb_squeeze": true
       },
       "vote_count": 2,
-      "range_high": 62.3,
+      "range_high": 0.105,
+      "breakout": false,
+      "was_sideways": true,
+      "is_sideways": true
+    },
+    {
+      "symbol": "UUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 1.0003,
+      "bar_time": 1796018400000,
+      "adx": 26.61,
+      "chop": 90.86,
+      "bb_width_pctl": 6.0,
+      "range_pct": 0.16,
+      "votes": {
+        "adx_low": false,
+        "chop_high": true,
+        "bb_squeeze": true
+      },
+      "vote_count": 2,
+      "range_high": 1.0008,
       "breakout": false,
       "was_sideways": true,
       "is_sideways": true

@@ -1,5 +1,60 @@
 [
   {
+    "symbol": "PEPEUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796104800000,
+    "detected_at_utc": "2026-12-01T06:52:47+00:00",
+    "price_at_signal": 3.7e-06,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "BABYUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1796104800000,
+    "detected_at_utc": "2026-12-01T06:52:47+00:00",
+    "price_at_signal": 0.00866,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "BEBUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796104800000,
+    "detected_at_utc": "2026-12-01T06:52:47+00:00",
+    "price_at_signal": 198.13,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "ETCUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796104800000,
+    "detected_at_utc": "2026-12-01T06:52:47+00:00",
+    "price_at_signal": 5.78,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "SKDDBUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1796104800000,
+    "detected_at_utc": "2026-12-01T06:52:47+00:00",
+    "price_at_signal": 7.8,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "EULUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1796104800000,
@@ -731,10 +786,10 @@
     "bar_time_entry": 1796090400000,
     "detected_at_utc": "2026-12-01T02:37:50+00:00",
     "price_at_signal": 1.214,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 1.176,
+    "evaluated_at": "2026-12-01T06:52:47+00:00"
   },
   {
     "symbol": "GTCUSDT",
@@ -742,10 +797,10 @@
     "bar_time_entry": 1796090400000,
     "detected_at_utc": "2026-12-01T02:37:50+00:00",
     "price_at_signal": 0.1225,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.12283,
+    "evaluated_at": "2026-12-01T06:52:47+00:00"
   },
   {
     "symbol": "XUSDUSDT",
@@ -3242,61 +3297,6 @@
     "evaluated": true,
     "outcome": "miss",
     "price_after": 0.11912,
-    "evaluated_at": "2026-11-30T19:22:51+00:00"
-  },
-  {
-    "symbol": "KAVAUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796050800000,
-    "detected_at_utc": "2026-11-30T15:07:52+00:00",
-    "price_at_signal": 0.02756,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.0271,
-    "evaluated_at": "2026-11-30T19:22:51+00:00"
-  },
-  {
-    "symbol": "CKBUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796050800000,
-    "detected_at_utc": "2026-11-30T15:07:52+00:00",
-    "price_at_signal": 0.0008,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.000809,
-    "evaluated_at": "2026-11-30T19:22:51+00:00"
-  },
-  {
-    "symbol": "JTOUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796050800000,
-    "detected_at_utc": "2026-11-30T15:07:52+00:00",
-    "price_at_signal": 0.2235,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.2276,
-    "evaluated_at": "2026-11-30T19:22:51+00:00"
-  },
-  {
-    "symbol": "ORDIUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796050800000,
-    "detected_at_utc": "2026-11-30T15:07:52+00:00",
-    "price_at_signal": 2.543,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 2.546,
-    "evaluated_at": "2026-11-30T19:22:51+00:00"
-  },
-  {
-    "symbol": "HOODBUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796050800000,
-    "detected_at_utc": "2026-11-30T15:07:52+00:00",
-    "price_at_signal": 68.47,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 68.86,
     "evaluated_at": "2026-11-30T19:22:51+00:00"
   }
 ]

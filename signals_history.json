@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "MMTUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796198400000,
+    "detected_at_utc": "2026-12-02T08:22:53+00:00",
+    "price_at_signal": 0.1184,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "BTCUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1796198400000,
@@ -830,10 +841,10 @@
     "bar_time_entry": 1796184000000,
     "detected_at_utc": "2026-12-02T04:22:52+00:00",
     "price_at_signal": 0.4644,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.4685,
+    "evaluated_at": "2026-12-02T08:22:53+00:00"
   },
   {
     "symbol": "ALGOUSDT",
@@ -841,10 +852,10 @@
     "bar_time_entry": 1796184000000,
     "detected_at_utc": "2026-12-02T04:22:52+00:00",
     "price_at_signal": 0.081,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.0809,
+    "evaluated_at": "2026-12-02T08:22:53+00:00"
   },
   {
     "symbol": "WUSDT",
@@ -852,10 +863,10 @@
     "bar_time_entry": 1796184000000,
     "detected_at_utc": "2026-12-02T04:22:52+00:00",
     "price_at_signal": 0.00911,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.00909,
+    "evaluated_at": "2026-12-02T08:22:53+00:00"
   },
   {
     "symbol": "BNBUSDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "miss",
     "price_after": 0.2362,
-    "evaluated_at": "2026-12-01T21:22:48+00:00"
-  },
-  {
-    "symbol": "RUNEUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796144400000,
-    "detected_at_utc": "2026-12-01T17:07:52+00:00",
-    "price_at_signal": 0.582,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 0.57,
     "evaluated_at": "2026-12-01T21:22:48+00:00"
   }
 ]

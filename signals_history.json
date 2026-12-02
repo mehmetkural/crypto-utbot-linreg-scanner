@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "RLUSDUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1796184000000,
+    "detected_at_utc": "2026-12-02T04:52:51+00:00",
+    "price_at_signal": 1.0011,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "TRXUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1796184000000,
@@ -665,10 +676,10 @@
     "bar_time_entry": 1796169600000,
     "detected_at_utc": "2026-12-02T00:37:53+00:00",
     "price_at_signal": 563.84,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 567.88,
+    "evaluated_at": "2026-12-02T04:52:51+00:00"
   },
   {
     "symbol": "XTZUSDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "hit",
     "price_after": 60431.7,
-    "evaluated_at": "2026-12-01T18:07:57+00:00"
-  },
-  {
-    "symbol": "XRPUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796133600000,
-    "detected_at_utc": "2026-12-01T14:07:54+00:00",
-    "price_at_signal": 0.9514,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.9516,
     "evaluated_at": "2026-12-01T18:07:57+00:00"
   }
 ]

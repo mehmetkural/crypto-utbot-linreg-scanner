@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "IDUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796205600000,
+    "detected_at_utc": "2026-12-02T10:37:48+00:00",
+    "price_at_signal": 0.0199,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "XUSDUSDT",
     "direction": "GUCLU_SAT",
     "bar_time_entry": 1796205600000,
@@ -830,10 +841,10 @@
     "bar_time_entry": 1796191200000,
     "detected_at_utc": "2026-12-02T06:37:43+00:00",
     "price_at_signal": 0.00302,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.00303,
+    "evaluated_at": "2026-12-02T10:37:48+00:00"
   },
   {
     "symbol": "VANAUSDT",
@@ -841,10 +852,10 @@
     "bar_time_entry": 1796191200000,
     "detected_at_utc": "2026-12-02T06:22:49+00:00",
     "price_at_signal": 0.772,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.732,
+    "evaluated_at": "2026-12-02T10:37:48+00:00"
   },
   {
     "symbol": "BERAUSDT",
@@ -852,10 +863,10 @@
     "bar_time_entry": 1796191200000,
     "detected_at_utc": "2026-12-02T06:22:49+00:00",
     "price_at_signal": 0.0809,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.0772,
+    "evaluated_at": "2026-12-02T10:37:48+00:00"
   },
   {
     "symbol": "PORTALUSDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "miss",
     "price_after": 0.00899,
-    "evaluated_at": "2026-12-01T22:22:55+00:00"
-  },
-  {
-    "symbol": "FLOKIUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796148000000,
-    "detected_at_utc": "2026-12-01T18:22:46+00:00",
-    "price_at_signal": 1.648e-05,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 1.645e-05,
     "evaluated_at": "2026-12-01T22:22:55+00:00"
   }
 ]

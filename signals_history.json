@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "RUNEUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796223600000,
+    "detected_at_utc": "2026-12-02T15:52:57+00:00",
+    "price_at_signal": 0.568,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "MEMEUSDT",
     "direction": "GUCLU_SAT",
     "bar_time_entry": 1796223600000,
@@ -1303,10 +1314,10 @@
     "bar_time_entry": 1796209200000,
     "detected_at_utc": "2026-12-02T11:52:53+00:00",
     "price_at_signal": 298.27,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 292.77,
+    "evaluated_at": "2026-12-02T15:52:57+00:00"
   },
   {
     "symbol": "1000CATUSDT",
@@ -1314,10 +1325,10 @@
     "bar_time_entry": 1796209200000,
     "detected_at_utc": "2026-12-02T11:52:53+00:00",
     "price_at_signal": 0.001414,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.001426,
+    "evaluated_at": "2026-12-02T15:52:57+00:00"
   },
   {
     "symbol": "SOLUSDT",
@@ -3287,16 +3298,5 @@
     "outcome": null,
     "price_after": null,
     "evaluated_at": null
-  },
-  {
-    "symbol": "CYBERUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796173200000,
-    "detected_at_utc": "2026-12-02T01:07:47+00:00",
-    "price_at_signal": 0.192,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.194,
-    "evaluated_at": "2026-12-02T05:07:53+00:00"
   }
 ]

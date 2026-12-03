@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "SKHYBUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796299200000,
+    "detected_at_utc": "2026-12-03T12:23:01+00:00",
+    "price_at_signal": 134.25,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "KORUBUSDT",
     "direction": "GUCLU_SAT",
     "bar_time_entry": 1796299200000,
@@ -577,10 +588,10 @@
     "bar_time_entry": 1796284800000,
     "detected_at_utc": "2026-12-03T08:22:50+00:00",
     "price_at_signal": 6.047,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 5.961,
+    "evaluated_at": "2026-12-03T12:23:01+00:00"
   },
   {
     "symbol": "ROBOUSDT",
@@ -588,10 +599,10 @@
     "bar_time_entry": 1796284800000,
     "detected_at_utc": "2026-12-03T08:22:50+00:00",
     "price_at_signal": 0.0029,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.0027,
+    "evaluated_at": "2026-12-03T12:23:01+00:00"
   },
   {
     "symbol": "CKBUSDT",
@@ -599,10 +610,10 @@
     "bar_time_entry": 1796284800000,
     "detected_at_utc": "2026-12-03T08:22:50+00:00",
     "price_at_signal": 0.000848,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.000937,
+    "evaluated_at": "2026-12-03T12:23:01+00:00"
   },
   {
     "symbol": "DOGSUSDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "hit",
     "price_after": 0.3297,
-    "evaluated_at": "2026-12-03T01:37:49+00:00"
-  },
-  {
-    "symbol": "POLUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796245200000,
-    "detected_at_utc": "2026-12-02T21:37:48+00:00",
-    "price_at_signal": 0.07459,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.07464,
     "evaluated_at": "2026-12-03T01:37:49+00:00"
   }
 ]

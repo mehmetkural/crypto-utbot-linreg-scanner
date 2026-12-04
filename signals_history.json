@@ -1,5 +1,27 @@
 [
   {
+    "symbol": "SSVUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796396400000,
+    "detected_at_utc": "2026-12-04T15:52:59+00:00",
+    "price_at_signal": 2.089,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "SUNUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796396400000,
+    "detected_at_utc": "2026-12-04T15:52:59+00:00",
+    "price_at_signal": 0.01346,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "RLUSDUSDT",
     "direction": "GUCLU_SAT",
     "bar_time_entry": 1796396400000,
@@ -819,10 +841,10 @@
     "bar_time_entry": 1796382000000,
     "detected_at_utc": "2026-12-04T11:52:54+00:00",
     "price_at_signal": 0.03835,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.03743,
+    "evaluated_at": "2026-12-04T15:52:59+00:00"
   },
   {
     "symbol": "RSRUSDT",
@@ -830,10 +852,10 @@
     "bar_time_entry": 1796382000000,
     "detected_at_utc": "2026-12-04T11:52:54+00:00",
     "price_at_signal": 0.001131,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.001105,
+    "evaluated_at": "2026-12-04T15:52:59+00:00"
   },
   {
     "symbol": "AMZNBUSDT",
@@ -841,10 +863,10 @@
     "bar_time_entry": 1796382000000,
     "detected_at_utc": "2026-12-04T11:37:57+00:00",
     "price_at_signal": 256.13,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 253.62,
+    "evaluated_at": "2026-12-04T15:52:59+00:00"
   },
   {
     "symbol": "STRKUSDT",
@@ -3275,28 +3297,6 @@
     "evaluated": true,
     "outcome": "hit",
     "price_after": 0.00078,
-    "evaluated_at": "2026-12-04T06:07:54+00:00"
-  },
-  {
-    "symbol": "EDUUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796349600000,
-    "detected_at_utc": "2026-12-04T02:07:54+00:00",
-    "price_at_signal": 0.038,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 0.0354,
-    "evaluated_at": "2026-12-04T06:07:54+00:00"
-  },
-  {
-    "symbol": "TSTUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796349600000,
-    "detected_at_utc": "2026-12-04T02:07:54+00:00",
-    "price_at_signal": 0.01036,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 0.01004,
     "evaluated_at": "2026-12-04T06:07:54+00:00"
   }
 ]

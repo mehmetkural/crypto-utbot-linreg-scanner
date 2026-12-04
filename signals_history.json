@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "SKDDBUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796407200000,
+    "detected_at_utc": "2026-12-04T18:52:50+00:00",
+    "price_at_signal": 7.09,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "INTCBUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1796407200000,
@@ -764,10 +775,10 @@
     "bar_time_entry": 1796392800000,
     "detected_at_utc": "2026-12-04T14:38:02+00:00",
     "price_at_signal": 55.49,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 59.57,
+    "evaluated_at": "2026-12-04T18:52:50+00:00"
   },
   {
     "symbol": "USD1USDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "hit",
     "price_after": 2.36,
-    "evaluated_at": "2026-12-04T06:53:05+00:00"
-  },
-  {
-    "symbol": "PENGUUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796349600000,
-    "detected_at_utc": "2026-12-04T02:52:51+00:00",
-    "price_at_signal": 0.003933,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.003963,
     "evaluated_at": "2026-12-04T06:53:05+00:00"
   }
 ]

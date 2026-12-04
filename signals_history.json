@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "QNTBUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796410800000,
+    "detected_at_utc": "2026-12-04T19:37:55+00:00",
+    "price_at_signal": 57.21,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1796410800000,
@@ -698,10 +709,10 @@
     "bar_time_entry": 1796396400000,
     "detected_at_utc": "2026-12-04T15:37:53+00:00",
     "price_at_signal": 1.0013,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 1.0013,
+    "evaluated_at": "2026-12-04T19:37:55+00:00"
   },
   {
     "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
@@ -709,10 +720,10 @@
     "bar_time_entry": 1796396400000,
     "detected_at_utc": "2026-12-04T15:37:53+00:00",
     "price_at_signal": 0.4343,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.4455,
+    "evaluated_at": "2026-12-04T19:37:55+00:00"
   },
   {
     "symbol": "TRXUSDT",
@@ -720,10 +731,10 @@
     "bar_time_entry": 1796396400000,
     "detected_at_utc": "2026-12-04T15:22:55+00:00",
     "price_at_signal": 0.2817,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.273,
+    "evaluated_at": "2026-12-04T19:37:55+00:00"
   },
   {
     "symbol": "BIGTIMEUSDT",
@@ -731,10 +742,10 @@
     "bar_time_entry": 1796396400000,
     "detected_at_utc": "2026-12-04T15:22:55+00:00",
     "price_at_signal": 0.00482,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.00474,
+    "evaluated_at": "2026-12-04T19:37:55+00:00"
   },
   {
     "symbol": "CRCLBUSDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "hit",
     "price_after": 0.02403,
-    "evaluated_at": "2026-12-04T07:08:01+00:00"
-  },
-  {
-    "symbol": "NFLXBUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796353200000,
-    "detected_at_utc": "2026-12-04T03:07:52+00:00",
-    "price_at_signal": 59.3,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 59.68,
     "evaluated_at": "2026-12-04T07:08:01+00:00"
   }
 ]

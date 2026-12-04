@@ -1,55 +1,12 @@
 {
-  "scanned_at_utc": "2026-12-04T08:55:08+00:00",
+  "scanned_at_utc": "2026-12-04T18:53:38+00:00",
   "timeframe": "2h",
-  "symbols_scanned": 314,
+  "symbols_scanned": 267,
   "symbols_errored": 2,
-  "ut_buy_count": 2,
-  "passed_count": 2,
+  "ut_buy_count": 0,
+  "passed_count": 0,
   "filtered_count": 0,
-  "passed_signals": [
-    {
-      "symbol": "HOMEUSDT",
-      "ut_signal": "buy",
-      "ut_trend": "up",
-      "last_close": 0.00418,
-      "bar_time": 1796371200000,
-      "adx": 28.09,
-      "chop": 57.3,
-      "bb_width_pctl": 86.0,
-      "range_pct": 12.11,
-      "votes": {
-        "adx_low": false,
-        "chop_high": false,
-        "bb_squeeze": false
-      },
-      "vote_count": 0,
-      "range_high": 0.0045,
-      "breakout": false,
-      "was_sideways": false,
-      "is_sideways": false
-    },
-    {
-      "symbol": "MMTUSDT",
-      "ut_signal": "buy",
-      "ut_trend": "up",
-      "last_close": 0.109,
-      "bar_time": 1796371200000,
-      "adx": 16.6,
-      "chop": 56.9,
-      "bb_width_pctl": 39.0,
-      "range_pct": 24.73,
-      "votes": {
-        "adx_low": true,
-        "chop_high": false,
-        "bb_squeeze": false
-      },
-      "vote_count": 1,
-      "range_high": 0.1296,
-      "breakout": false,
-      "was_sideways": false,
-      "is_sideways": false
-    }
-  ],
+  "passed_signals": [],
   "filtered_signals": [],
   "criteria": {
     "adx_below": 20.0,

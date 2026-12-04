@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "CUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796385600000,
+    "detected_at_utc": "2026-12-04T12:53:05+00:00",
+    "price_at_signal": 0.0529,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "ZENUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1796385600000,
@@ -478,10 +489,10 @@
     "bar_time_entry": 1796371200000,
     "detected_at_utc": "2026-12-04T08:52:51+00:00",
     "price_at_signal": 4.022e-05,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 4.049e-05,
+    "evaluated_at": "2026-12-04T12:53:05+00:00"
   },
   {
     "symbol": "INJUSDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "miss",
     "price_after": 0.003997,
-    "evaluated_at": "2026-12-04T02:23:13+00:00"
-  },
-  {
-    "symbol": "PENDLEUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796335200000,
-    "detected_at_utc": "2026-12-03T22:22:56+00:00",
-    "price_at_signal": 1.176,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 1.143,
     "evaluated_at": "2026-12-04T02:23:13+00:00"
   }
 ]

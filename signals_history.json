@@ -1,5 +1,38 @@
 [
   {
+    "symbol": "PEPEUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1796479200000,
+    "detected_at_utc": "2026-12-05T14:22:58+00:00",
+    "price_at_signal": 2.89e-06,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "ALGOUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1796479200000,
+    "detected_at_utc": "2026-12-05T14:22:58+00:00",
+    "price_at_signal": 0.1109,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "HBARUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1796479200000,
+    "detected_at_utc": "2026-12-05T14:22:58+00:00",
+    "price_at_signal": 0.04546,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "SPCXBUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1796479200000,
@@ -1215,10 +1248,10 @@
     "bar_time_entry": 1796464800000,
     "detected_at_utc": "2026-12-05T10:22:54+00:00",
     "price_at_signal": 0.03436,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.03312,
+    "evaluated_at": "2026-12-05T14:22:58+00:00"
   },
   {
     "symbol": "ALGOUSDT",
@@ -3265,38 +3298,5 @@
     "outcome": "miss",
     "price_after": 1.0014,
     "evaluated_at": "2026-12-05T06:38:07+00:00"
-  },
-  {
-    "symbol": "QNTBUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796436000000,
-    "detected_at_utc": "2026-12-05T02:23:11+00:00",
-    "price_at_signal": 54.45,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 54.54,
-    "evaluated_at": "2026-12-05T06:38:07+00:00"
-  },
-  {
-    "symbol": "HMSTRUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796436000000,
-    "detected_at_utc": "2026-12-05T02:23:11+00:00",
-    "price_at_signal": 9e-05,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 9.01e-05,
-    "evaluated_at": "2026-12-05T06:38:07+00:00"
-  },
-  {
-    "symbol": "BFUSDUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796436000000,
-    "detected_at_utc": "2026-12-05T02:07:57+00:00",
-    "price_at_signal": 1.0,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.9997,
-    "evaluated_at": "2026-12-05T06:08:09+00:00"
   }
 ]

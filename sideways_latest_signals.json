@@ -1,12 +1,97 @@
 {
-  "scanned_at_utc": "2026-12-04T18:53:38+00:00",
+  "scanned_at_utc": "2026-12-05T02:22:52+00:00",
   "timeframe": "2h",
-  "symbols_scanned": 267,
+  "symbols_scanned": 362,
   "symbols_errored": 2,
-  "ut_buy_count": 0,
-  "passed_count": 0,
+  "ut_buy_count": 4,
+  "passed_count": 4,
   "filtered_count": 0,
-  "passed_signals": [],
+  "passed_signals": [
+    {
+      "symbol": "EULUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 0.765,
+      "bar_time": 1796436000000,
+      "adx": 24.58,
+      "chop": 46.88,
+      "bb_width_pctl": 40.0,
+      "range_pct": 56.64,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 1.049,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "PARTIUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 0.0302,
+      "bar_time": 1796436000000,
+      "adx": 54.06,
+      "chop": 57.62,
+      "bb_width_pctl": 54.0,
+      "range_pct": 69.46,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 0.0444,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "STRKUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 0.03512,
+      "bar_time": 1796436000000,
+      "adx": 36.11,
+      "chop": 50.26,
+      "bb_width_pctl": 82.0,
+      "range_pct": 57.62,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 0.04425,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "USDSUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 1.0013,
+      "bar_time": 1796436000000,
+      "adx": 27.88,
+      "chop": 23.46,
+      "bb_width_pctl": 82.0,
+      "range_pct": 0.57,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 1.0019,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    }
+  ],
   "filtered_signals": [],
   "criteria": {
     "adx_below": 20.0,

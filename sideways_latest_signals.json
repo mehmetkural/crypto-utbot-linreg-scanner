@@ -1,12 +1,160 @@
 {
-  "scanned_at_utc": "2026-12-05T13:09:57+00:00",
+  "scanned_at_utc": "2026-12-05T21:50:25+00:00",
   "timeframe": "2h",
-  "symbols_scanned": 374,
+  "symbols_scanned": 343,
   "symbols_errored": 1,
-  "ut_buy_count": 0,
-  "passed_count": 0,
+  "ut_buy_count": 7,
+  "passed_count": 7,
   "filtered_count": 0,
-  "passed_signals": [],
+  "passed_signals": [
+    {
+      "symbol": "AEROUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 0.3116,
+      "bar_time": 1796500800000,
+      "adx": 45.62,
+      "chop": 38.92,
+      "bb_width_pctl": 97.0,
+      "range_pct": 33.53,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 0.3805,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "AXLUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 0.0222,
+      "bar_time": 1796500800000,
+      "adx": 64.56,
+      "chop": 38.39,
+      "bb_width_pctl": 92.0,
+      "range_pct": 51.38,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 0.0308,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "BOMEUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 0.0003883,
+      "bar_time": 1796500800000,
+      "adx": 48.25,
+      "chop": 33.0,
+      "bb_width_pctl": 98.0,
+      "range_pct": 52.28,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 0.0005246,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "GENIUSUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 0.2499,
+      "bar_time": 1796500800000,
+      "adx": 22.15,
+      "chop": 43.1,
+      "bb_width_pctl": 81.0,
+      "range_pct": 14.09,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 0.2563,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 60.31,
+      "bar_time": 1796500800000,
+      "adx": 25.72,
+      "chop": 55.41,
+      "bb_width_pctl": 87.0,
+      "range_pct": 20.92,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 67.07,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "SUSHIUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 0.1195,
+      "bar_time": 1796500800000,
+      "adx": 45.28,
+      "chop": 35.18,
+      "bb_width_pctl": 98.0,
+      "range_pct": 43.26,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 0.155,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "VETUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 0.003835,
+      "bar_time": 1796500800000,
+      "adx": 58.15,
+      "chop": 43.99,
+      "bb_width_pctl": 96.0,
+      "range_pct": 33.08,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 0.004635,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    }
+  ],
   "filtered_signals": [],
   "criteria": {
     "adx_below": 20.0,

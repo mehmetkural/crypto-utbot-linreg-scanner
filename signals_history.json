@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "GENIUSUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796468400000,
+    "detected_at_utc": "2026-12-05T11:38:04+00:00",
+    "price_at_signal": 0.2393,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "JSTUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1796468400000,
@@ -379,10 +390,10 @@
     "bar_time_entry": 1796454000000,
     "detected_at_utc": "2026-12-05T07:37:57+00:00",
     "price_at_signal": 2.67,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 2.68,
+    "evaluated_at": "2026-12-05T11:38:04+00:00"
   },
   {
     "symbol": "MEMEUSDT",
@@ -390,10 +401,10 @@
     "bar_time_entry": 1796454000000,
     "detected_at_utc": "2026-12-05T07:37:57+00:00",
     "price_at_signal": 0.000396,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.000517,
+    "evaluated_at": "2026-12-05T11:38:04+00:00"
   },
   {
     "symbol": "CYPHBUSDT",
@@ -401,10 +412,10 @@
     "bar_time_entry": 1796454000000,
     "detected_at_utc": "2026-12-05T07:37:57+00:00",
     "price_at_signal": 1.85,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 1.79,
+    "evaluated_at": "2026-12-05T11:38:04+00:00"
   },
   {
     "symbol": "CRCLBUSDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "hit",
     "price_after": 2.023,
-    "evaluated_at": "2026-12-04T20:37:58+00:00"
-  },
-  {
-    "symbol": "BEBUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796400000000,
-    "detected_at_utc": "2026-12-04T16:37:56+00:00",
-    "price_at_signal": 220.79,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 215.97,
     "evaluated_at": "2026-12-04T20:37:58+00:00"
   }
 ]

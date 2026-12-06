@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "PLUMEUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1796551200000,
+    "detected_at_utc": "2026-12-06T10:22:51+00:00",
+    "price_at_signal": 0.0086,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "HYPEUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1796551200000,
@@ -324,10 +335,10 @@
     "bar_time_entry": 1796536800000,
     "detected_at_utc": "2026-12-06T06:07:53+00:00",
     "price_at_signal": 59.35,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 61.87,
+    "evaluated_at": "2026-12-06T10:22:51+00:00"
   },
   {
     "symbol": "POLUSDT",
@@ -335,10 +346,10 @@
     "bar_time_entry": 1796536800000,
     "detected_at_utc": "2026-12-06T06:07:53+00:00",
     "price_at_signal": 0.05869,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.06069,
+    "evaluated_at": "2026-12-06T10:22:51+00:00"
   },
   {
     "symbol": "ENSOUSDT",
@@ -3287,16 +3298,5 @@
     "outcome": "hit",
     "price_after": 2.72,
     "evaluated_at": "2026-12-05T21:53:07+00:00"
-  },
-  {
-    "symbol": "ASMLBUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796490000000,
-    "detected_at_utc": "2026-12-05T17:52:59+00:00",
-    "price_at_signal": 1318.16,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
   }
 ]

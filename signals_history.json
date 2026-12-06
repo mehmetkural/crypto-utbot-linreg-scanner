@@ -1,5 +1,27 @@
 [
   {
+    "symbol": "XPLUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1796554800000,
+    "detected_at_utc": "2026-12-06T11:22:45+00:00",
+    "price_at_signal": 0.02535,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "SAHARAUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796554800000,
+    "detected_at_utc": "2026-12-06T11:22:45+00:00",
+    "price_at_signal": 0.00356,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "CRVUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1796554800000,
@@ -379,10 +401,10 @@
     "bar_time_entry": 1796540400000,
     "detected_at_utc": "2026-12-06T07:07:58+00:00",
     "price_at_signal": 0.01223,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.01218,
+    "evaluated_at": "2026-12-06T11:22:45+00:00"
   },
   {
     "symbol": "FORMUSDT",
@@ -390,10 +412,10 @@
     "bar_time_entry": 1796540400000,
     "detected_at_utc": "2026-12-06T07:07:58+00:00",
     "price_at_signal": 0.1175,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.1215,
+    "evaluated_at": "2026-12-06T11:22:45+00:00"
   },
   {
     "symbol": "HOMEUSDT",
@@ -3275,28 +3297,6 @@
     "evaluated": true,
     "outcome": "miss",
     "price_after": 0.0958,
-    "evaluated_at": "2026-12-05T21:53:07+00:00"
-  },
-  {
-    "symbol": "WBETHUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796490000000,
-    "detected_at_utc": "2026-12-05T17:52:59+00:00",
-    "price_at_signal": 1509.79,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 1487.1,
-    "evaluated_at": "2026-12-05T21:53:07+00:00"
-  },
-  {
-    "symbol": "KORUBUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796490000000,
-    "detected_at_utc": "2026-12-05T17:52:59+00:00",
-    "price_at_signal": 7.42,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 7.28,
     "evaluated_at": "2026-12-05T21:53:07+00:00"
   }
 ]

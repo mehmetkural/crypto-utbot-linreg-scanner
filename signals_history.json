@@ -1,5 +1,38 @@
 [
   {
+    "symbol": "JASMYUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796601600000,
+    "detected_at_utc": "2026-12-07T00:07:43+00:00",
+    "price_at_signal": 0.00299,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "BIGTIMEUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1796601600000,
+    "detected_at_utc": "2026-12-07T00:07:43+00:00",
+    "price_at_signal": 0.00437,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "PORTALUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796601600000,
+    "detected_at_utc": "2026-12-07T00:07:43+00:00",
+    "price_at_signal": 0.00966,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "ALGOUSDT",
     "direction": "GUCLU_SAT",
     "bar_time_entry": 1796598000000,
@@ -665,10 +698,10 @@
     "bar_time_entry": 1796583600000,
     "detected_at_utc": "2026-12-06T19:52:46+00:00",
     "price_at_signal": 1.881,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 1.885,
+    "evaluated_at": "2026-12-07T00:07:43+00:00"
   },
   {
     "symbol": "MONUSDT",
@@ -3265,38 +3298,5 @@
     "outcome": null,
     "price_after": null,
     "evaluated_at": null
-  },
-  {
-    "symbol": "NOTUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796504400000,
-    "detected_at_utc": "2026-12-05T21:22:56+00:00",
-    "price_at_signal": 0.00021,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
-  },
-  {
-    "symbol": "ONDOUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796504400000,
-    "detected_at_utc": "2026-12-05T21:07:56+00:00",
-    "price_at_signal": 0.2198,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 0.2238,
-    "evaluated_at": "2026-12-06T01:22:51+00:00"
-  },
-  {
-    "symbol": "SHIBUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796504400000,
-    "detected_at_utc": "2026-12-05T21:07:56+00:00",
-    "price_at_signal": 2.96e-06,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 3.03e-06,
-    "evaluated_at": "2026-12-06T01:22:51+00:00"
   }
 ]

@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "NOMUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796673600000,
+    "detected_at_utc": "2026-12-07T20:37:50+00:00",
+    "price_at_signal": 0.000959,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "PAXGUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1796673600000,
@@ -522,10 +533,10 @@
     "bar_time_entry": 1796659200000,
     "detected_at_utc": "2026-12-07T16:37:44+00:00",
     "price_at_signal": 0.02177,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.02225,
+    "evaluated_at": "2026-12-07T20:37:50+00:00"
   },
   {
     "symbol": "SENTUSDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "miss",
     "price_after": 0.126,
-    "evaluated_at": "2026-12-07T10:07:45+00:00"
-  },
-  {
-    "symbol": "NOMUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796623200000,
-    "detected_at_utc": "2026-12-07T06:07:44+00:00",
-    "price_at_signal": 0.000954,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.000987,
     "evaluated_at": "2026-12-07T10:07:45+00:00"
   }
 ]

@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "GRAMUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1796616000000,
+    "detected_at_utc": "2026-12-07T04:52:51+00:00",
+    "price_at_signal": 0.806,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "CAKEUSDT",
     "direction": "GUCLU_SAT",
     "bar_time_entry": 1796616000000,
@@ -511,10 +522,10 @@
     "bar_time_entry": 1796601600000,
     "detected_at_utc": "2026-12-07T00:52:49+00:00",
     "price_at_signal": 38.79,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 36.41,
+    "evaluated_at": "2026-12-07T04:52:51+00:00"
   },
   {
     "symbol": "SOXSBUSDT",
@@ -522,10 +533,10 @@
     "bar_time_entry": 1796601600000,
     "detected_at_utc": "2026-12-07T00:52:49+00:00",
     "price_at_signal": 45.9,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 48.79,
+    "evaluated_at": "2026-12-07T04:52:51+00:00"
   },
   {
     "symbol": "TSLABUSDT",
@@ -533,10 +544,10 @@
     "bar_time_entry": 1796601600000,
     "detected_at_utc": "2026-12-07T00:52:49+00:00",
     "price_at_signal": 412.55,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 410.89,
+    "evaluated_at": "2026-12-07T04:52:51+00:00"
   },
   {
     "symbol": "JTOUSDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "miss",
     "price_after": 0.002206,
-    "evaluated_at": "2026-12-06T02:22:49+00:00"
-  },
-  {
-    "symbol": "CRVUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796508000000,
-    "detected_at_utc": "2026-12-05T22:07:51+00:00",
-    "price_at_signal": 0.1305,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.1274,
     "evaluated_at": "2026-12-06T02:22:49+00:00"
   }
 ]

@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "INITUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796720400000,
+    "detected_at_utc": "2026-12-08T09:52:56+00:00",
+    "price_at_signal": 0.12295,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "UNIUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1796720400000,
@@ -819,10 +830,10 @@
     "bar_time_entry": 1796706000000,
     "detected_at_utc": "2026-12-08T05:52:53+00:00",
     "price_at_signal": 453.09,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 448.85,
+    "evaluated_at": "2026-12-08T09:52:56+00:00"
   },
   {
     "symbol": "BOMEUSDT",
@@ -830,10 +841,10 @@
     "bar_time_entry": 1796706000000,
     "detected_at_utc": "2026-12-08T05:52:53+00:00",
     "price_at_signal": 0.0004274,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.0004485,
+    "evaluated_at": "2026-12-08T09:52:56+00:00"
   },
   {
     "symbol": "BNSOLUSDT",
@@ -841,10 +852,10 @@
     "bar_time_entry": 1796706000000,
     "detected_at_utc": "2026-12-08T05:52:53+00:00",
     "price_at_signal": 68.6,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 68.6,
+    "evaluated_at": "2026-12-08T09:52:56+00:00"
   },
   {
     "symbol": "OPUSDT",
@@ -3287,16 +3298,5 @@
     "outcome": "miss",
     "price_after": 0.1299,
     "evaluated_at": "2026-12-07T18:22:52+00:00"
-  },
-  {
-    "symbol": "CKBUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796652000000,
-    "detected_at_utc": "2026-12-07T14:07:48+00:00",
-    "price_at_signal": 0.001654,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.00176,
-    "evaluated_at": "2026-12-07T18:07:55+00:00"
   }
 ]

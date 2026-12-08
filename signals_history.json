@@ -1,5 +1,27 @@
 [
   {
+    "symbol": "SENTUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796745600000,
+    "detected_at_utc": "2026-12-08T16:37:48+00:00",
+    "price_at_signal": 0.02335,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "ALLOUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796745600000,
+    "detected_at_utc": "2026-12-08T16:37:48+00:00",
+    "price_at_signal": 0.1043,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "PROMUSDT",
     "direction": "GUCLU_SAT",
     "bar_time_entry": 1796745600000,
@@ -1369,10 +1391,10 @@
     "bar_time_entry": 1796731200000,
     "detected_at_utc": "2026-12-08T12:22:53+00:00",
     "price_at_signal": 0.00415,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.004075,
+    "evaluated_at": "2026-12-08T16:37:48+00:00"
   },
   {
     "symbol": "XLMUSDT",
@@ -3276,27 +3298,5 @@
     "outcome": "hit",
     "price_after": 40.75,
     "evaluated_at": "2026-12-08T06:08:15+00:00"
-  },
-  {
-    "symbol": "AXTIBUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796695200000,
-    "detected_at_utc": "2026-12-08T02:07:55+00:00",
-    "price_at_signal": 34.45,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 35.63,
-    "evaluated_at": "2026-12-08T06:08:15+00:00"
-  },
-  {
-    "symbol": "MINIMAXBUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796695200000,
-    "detected_at_utc": "2026-12-08T02:07:55+00:00",
-    "price_at_signal": 22.7,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
   }
 ]

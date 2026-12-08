@@ -1,5 +1,71 @@
 [
   {
+    "symbol": "BTCUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796691600000,
+    "detected_at_utc": "2026-12-08T01:07:45+00:00",
+    "price_at_signal": 46931.78,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "XLMUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796691600000,
+    "detected_at_utc": "2026-12-08T01:07:45+00:00",
+    "price_at_signal": 0.1223,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "BCHUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796691600000,
+    "detected_at_utc": "2026-12-08T01:07:45+00:00",
+    "price_at_signal": 184.3,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "WBTCUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796691600000,
+    "detected_at_utc": "2026-12-08T01:07:45+00:00",
+    "price_at_signal": 46994.24,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "VETUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796691600000,
+    "detected_at_utc": "2026-12-08T01:07:45+00:00",
+    "price_at_signal": 0.004025,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
+    "symbol": "AIXBTUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796691600000,
+    "detected_at_utc": "2026-12-08T01:07:45+00:00",
+    "price_at_signal": 0.01052,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "NEXOUSDT",
     "direction": "GUCLU_SAT",
     "bar_time_entry": 1796688000000,
@@ -434,10 +500,10 @@
     "bar_time_entry": 1796673600000,
     "detected_at_utc": "2026-12-07T20:53:01+00:00",
     "price_at_signal": 3755.19,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 3746.06,
+    "evaluated_at": "2026-12-08T01:07:45+00:00"
   },
   {
     "symbol": "NOMUSDT",
@@ -3232,71 +3298,5 @@
     "outcome": "miss",
     "price_after": 0.1105,
     "evaluated_at": "2026-12-07T14:07:48+00:00"
-  },
-  {
-    "symbol": "WUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796637600000,
-    "detected_at_utc": "2026-12-07T10:07:45+00:00",
-    "price_at_signal": 0.00786,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 0.00758,
-    "evaluated_at": "2026-12-07T14:07:48+00:00"
-  },
-  {
-    "symbol": "QIUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796634000000,
-    "detected_at_utc": "2026-12-07T09:52:47+00:00",
-    "price_at_signal": 0.00149,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.001434,
-    "evaluated_at": "2026-12-07T14:07:48+00:00"
-  },
-  {
-    "symbol": "OPGUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796634000000,
-    "detected_at_utc": "2026-12-07T09:37:43+00:00",
-    "price_at_signal": 0.1284,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.123,
-    "evaluated_at": "2026-12-07T13:37:46+00:00"
-  },
-  {
-    "symbol": "IOTAUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796634000000,
-    "detected_at_utc": "2026-12-07T09:37:43+00:00",
-    "price_at_signal": 0.0284,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 0.0273,
-    "evaluated_at": "2026-12-07T13:37:46+00:00"
-  },
-  {
-    "symbol": "STRKUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796634000000,
-    "detected_at_utc": "2026-12-07T09:22:47+00:00",
-    "price_at_signal": 0.05561,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 0.0527,
-    "evaluated_at": "2026-12-07T13:22:51+00:00"
-  },
-  {
-    "symbol": "NOMUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796634000000,
-    "detected_at_utc": "2026-12-07T09:22:47+00:00",
-    "price_at_signal": 0.000992,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.000965,
-    "evaluated_at": "2026-12-07T13:22:51+00:00"
   }
 ]

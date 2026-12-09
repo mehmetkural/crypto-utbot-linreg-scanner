@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "WUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1796785200000,
+    "detected_at_utc": "2026-12-09T03:22:45+00:00",
+    "price_at_signal": 0.00714,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "ETHUSDT",
     "direction": "GUCLU_SAT",
     "bar_time_entry": 1796785200000,
@@ -1028,10 +1039,10 @@
     "bar_time_entry": 1796770800000,
     "detected_at_utc": "2026-12-08T23:07:54+00:00",
     "price_at_signal": 0.1281,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.1266,
+    "evaluated_at": "2026-12-09T03:22:45+00:00"
   },
   {
     "symbol": "GUSDT",
@@ -1039,10 +1050,10 @@
     "bar_time_entry": 1796770800000,
     "detected_at_utc": "2026-12-08T23:07:54+00:00",
     "price_at_signal": 0.00239,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.0024,
+    "evaluated_at": "2026-12-09T03:22:45+00:00"
   },
   {
     "symbol": "EULUSDT",
@@ -1050,10 +1061,10 @@
     "bar_time_entry": 1796770800000,
     "detected_at_utc": "2026-12-08T23:07:54+00:00",
     "price_at_signal": 0.738,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.706,
+    "evaluated_at": "2026-12-09T03:22:45+00:00"
   },
   {
     "symbol": "TRBUSDT",
@@ -1061,10 +1072,10 @@
     "bar_time_entry": 1796770800000,
     "detected_at_utc": "2026-12-08T23:07:54+00:00",
     "price_at_signal": 12.17,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 12.21,
+    "evaluated_at": "2026-12-09T03:22:45+00:00"
   },
   {
     "symbol": "IOTAUSDT",
@@ -1072,10 +1083,10 @@
     "bar_time_entry": 1796770800000,
     "detected_at_utc": "2026-12-08T23:07:54+00:00",
     "price_at_signal": 0.0264,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.0263,
+    "evaluated_at": "2026-12-09T03:22:45+00:00"
   },
   {
     "symbol": "HEIUSDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "hit",
     "price_after": 127.87,
-    "evaluated_at": "2026-12-08T18:07:46+00:00"
-  },
-  {
-    "symbol": "INTCBUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796738400000,
-    "detected_at_utc": "2026-12-08T14:07:46+00:00",
-    "price_at_signal": 56.32,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 54.79,
     "evaluated_at": "2026-12-08T18:07:46+00:00"
   }
 ]

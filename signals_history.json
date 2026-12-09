@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "PROMUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1796774400000,
+    "detected_at_utc": "2026-12-09T00:52:50+00:00",
+    "price_at_signal": 4.917,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "NMRUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1796774400000,
@@ -467,10 +478,10 @@
     "bar_time_entry": 1796760000000,
     "detected_at_utc": "2026-12-08T20:37:54+00:00",
     "price_at_signal": 0.1145,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.1141,
+    "evaluated_at": "2026-12-09T00:52:50+00:00"
   },
   {
     "symbol": "ARBUSDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "miss",
     "price_after": 0.2264,
-    "evaluated_at": "2026-12-08T13:37:51+00:00"
-  },
-  {
-    "symbol": "PENGUUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796720400000,
-    "detected_at_utc": "2026-12-08T09:37:49+00:00",
-    "price_at_signal": 0.003442,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 0.003403,
     "evaluated_at": "2026-12-08T13:37:51+00:00"
   }
 ]

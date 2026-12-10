@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "GRAMUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796940000000,
+    "detected_at_utc": "2026-12-10T22:52:51+00:00",
+    "price_at_signal": 0.74,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "AEROUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1796940000000,
@@ -335,10 +346,10 @@
     "bar_time_entry": 1796925600000,
     "detected_at_utc": "2026-12-10T18:37:54+00:00",
     "price_at_signal": 137.99,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 137.69,
+    "evaluated_at": "2026-12-10T22:52:51+00:00"
   },
   {
     "symbol": "APEUSDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "hit",
     "price_after": 0.0009,
-    "evaluated_at": "2026-12-10T12:07:55+00:00"
-  },
-  {
-    "symbol": "TUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796889600000,
-    "detected_at_utc": "2026-12-10T08:07:46+00:00",
-    "price_at_signal": 0.0033,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 0.00324,
     "evaluated_at": "2026-12-10T12:07:55+00:00"
   }
 ]

@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "WIFUSDT",
+    "direction": "GUCLU_SAT",
+    "bar_time_entry": 1796896800000,
+    "detected_at_utc": "2026-12-10T10:52:47+00:00",
+    "price_at_signal": 0.1171,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "1000CHEEMSUSDT",
     "direction": "GUCLU_AL",
     "bar_time_entry": 1796896800000,
@@ -1424,10 +1435,10 @@
     "bar_time_entry": 1796882400000,
     "detected_at_utc": "2026-12-10T06:37:53+00:00",
     "price_at_signal": 0.0413,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.03964,
+    "evaluated_at": "2026-12-10T10:52:47+00:00"
   },
   {
     "symbol": "GALAUSDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "miss",
     "price_after": 0.00701,
-    "evaluated_at": "2026-12-10T04:22:48+00:00"
-  },
-  {
-    "symbol": "AMZNBUSDT",
-    "direction": "GUCLU_AL",
-    "bar_time_entry": 1796860800000,
-    "detected_at_utc": "2026-12-10T00:07:52+00:00",
-    "price_at_signal": 258.16,
-    "evaluated": true,
-    "outcome": "miss",
-    "price_after": 254.91,
     "evaluated_at": "2026-12-10T04:22:48+00:00"
   }
 ]

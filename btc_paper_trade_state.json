@@ -1,10 +1,10 @@
 {
   "initial_budget_eur": 100.0,
-  "position": "long",
-  "cash_eur": 0.0,
-  "btc_amount": 0.0013437727066793845,
-  "entry_price": 46788.23,
-  "entry_at_utc": "2026-12-06T12:53:13+00:00",
+  "position": "flat",
+  "cash_eur": 64.88321856520888,
+  "btc_amount": 0.0,
+  "entry_price": null,
+  "entry_at_utc": null,
   "trades": [
     {
       "type": "buy",
@@ -301,6 +301,16 @@
       "price": 46788.23,
       "btc_amount": 0.0013437727066793845,
       "cash_used_eur": 62.87274646783758
+    },
+    {
+      "type": "sell",
+      "time_utc": "2026-12-10T08:23:05+00:00",
+      "bar_time": 1796889600000,
+      "price": 48284.37,
+      "btc_amount": 0.0013437727066793845,
+      "cash_after_eur": 64.88321856520888,
+      "pnl_eur": 2.0104720973712986,
+      "pnl_pct": 3.1976845458783107
     }
   ]
 }

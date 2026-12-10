@@ -1,5 +1,16 @@
 [
   {
+    "symbol": "AGLDUSDT",
+    "direction": "GUCLU_AL",
+    "bar_time_entry": 1796868000000,
+    "detected_at_utc": "2026-12-10T02:38:03+00:00",
+    "price_at_signal": 0.1051,
+    "evaluated": false,
+    "outcome": null,
+    "price_after": null,
+    "evaluated_at": null
+  },
+  {
     "symbol": "NVDABUSDT",
     "direction": "GUCLU_SAT",
     "bar_time_entry": 1796868000000,
@@ -1347,10 +1358,10 @@
     "bar_time_entry": 1796853600000,
     "detected_at_utc": "2026-12-09T22:37:55+00:00",
     "price_at_signal": 5.236,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 5.25,
+    "evaluated_at": "2026-12-10T02:38:03+00:00"
   },
   {
     "symbol": "ESPUSDT",
@@ -1358,10 +1369,10 @@
     "bar_time_entry": 1796853600000,
     "detected_at_utc": "2026-12-09T22:37:55+00:00",
     "price_at_signal": 0.097,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 0.09599,
+    "evaluated_at": "2026-12-10T02:38:03+00:00"
   },
   {
     "symbol": "XECUSDT",
@@ -1380,10 +1391,10 @@
     "bar_time_entry": 1796853600000,
     "detected_at_utc": "2026-12-09T22:22:56+00:00",
     "price_at_signal": 1.277,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "miss",
+    "price_after": 1.263,
+    "evaluated_at": "2026-12-10T02:38:03+00:00"
   },
   {
     "symbol": "LAUSDT",
@@ -1391,10 +1402,10 @@
     "bar_time_entry": 1796853600000,
     "detected_at_utc": "2026-12-09T22:22:56+00:00",
     "price_at_signal": 0.0312,
-    "evaluated": false,
-    "outcome": null,
-    "price_after": null,
-    "evaluated_at": null
+    "evaluated": true,
+    "outcome": "hit",
+    "price_after": 0.0322,
+    "evaluated_at": "2026-12-10T02:38:03+00:00"
   },
   {
     "symbol": "ARBUSDT",
@@ -3286,17 +3297,6 @@
     "evaluated": true,
     "outcome": "miss",
     "price_after": 0.02889,
-    "evaluated_at": "2026-12-09T21:52:47+00:00"
-  },
-  {
-    "symbol": "CHZUSDT",
-    "direction": "GUCLU_SAT",
-    "bar_time_entry": 1796835600000,
-    "detected_at_utc": "2026-12-09T17:37:55+00:00",
-    "price_at_signal": 0.00712,
-    "evaluated": true,
-    "outcome": "hit",
-    "price_after": 0.0071,
     "evaluated_at": "2026-12-09T21:52:47+00:00"
   }
 ]

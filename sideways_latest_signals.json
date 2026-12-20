@@ -1,56 +1,57 @@
 {
-  "scanned_at_utc": "2026-12-20T00:39:28+00:00",
+  "scanned_at_utc": "2026-12-20T07:50:52+00:00",
   "timeframe": "2h",
-  "symbols_scanned": 173,
+  "symbols_scanned": 157,
   "symbols_errored": 0,
   "ut_buy_count": 2,
-  "passed_count": 2,
-  "filtered_count": 0,
+  "passed_count": 1,
+  "filtered_count": 1,
   "passed_signals": [
     {
-      "symbol": "ARBUSDT",
+      "symbol": "CKBUSDT",
       "ut_signal": "buy",
       "ut_trend": "up",
-      "last_close": 0.1111,
-      "bar_time": 1797724800000,
-      "adx": 29.0,
-      "chop": 58.63,
-      "bb_width_pctl": 80.0,
-      "range_pct": 8.79,
+      "last_close": 0.001449,
+      "bar_time": 1797746400000,
+      "adx": 30.5,
+      "chop": 68.48,
+      "bb_width_pctl": 7.0,
+      "range_pct": 9.55,
       "votes": {
         "adx_low": false,
-        "chop_high": false,
-        "bb_squeeze": false
+        "chop_high": true,
+        "bb_squeeze": true
       },
-      "vote_count": 0,
-      "range_high": 0.1126,
-      "breakout": false,
-      "was_sideways": false,
-      "is_sideways": false
-    },
-    {
-      "symbol": "CELOUSDT",
-      "ut_signal": "buy",
-      "ut_trend": "up",
-      "last_close": 0.0499,
-      "bar_time": 1797724800000,
-      "adx": 28.22,
-      "chop": 57.6,
-      "bb_width_pctl": 70.0,
-      "range_pct": 7.7,
-      "votes": {
-        "adx_low": false,
-        "chop_high": false,
-        "bb_squeeze": false
-      },
-      "vote_count": 0,
-      "range_high": 0.05088,
-      "breakout": false,
-      "was_sideways": false,
+      "vote_count": 2,
+      "range_high": 0.00143,
+      "breakout": true,
+      "was_sideways": true,
       "is_sideways": false
     }
   ],
-  "filtered_signals": [],
+  "filtered_signals": [
+    {
+      "symbol": "ALGOUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 0.1083,
+      "bar_time": 1797746400000,
+      "adx": 17.01,
+      "chop": 59.14,
+      "bb_width_pctl": 1.0,
+      "range_pct": 7.83,
+      "votes": {
+        "adx_low": true,
+        "chop_high": false,
+        "bb_squeeze": true
+      },
+      "vote_count": 2,
+      "range_high": 0.1084,
+      "breakout": false,
+      "was_sideways": true,
+      "is_sideways": true
+    }
+  ],
   "criteria": {
     "adx_below": 20.0,
     "chop_above": 61.8,

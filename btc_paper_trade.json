@@ -1,19 +1,19 @@
 {
-  "updated_at_utc": "2026-12-22T18:12:13+00:00",
+  "updated_at_utc": "2026-12-22T23:15:23+00:00",
   "symbol": "BTCUSDT",
   "timeframe": "4h",
   "initial_budget_eur": 100.0,
-  "position": "flat",
-  "cash_eur": 64.88321856520888,
-  "btc_amount": 0.0,
-  "entry_price": null,
-  "entry_at_utc": null,
-  "current_price": 45035.11,
-  "trend": "down",
+  "position": "long",
+  "cash_eur": 0.0,
+  "btc_amount": 0.0013386658315937294,
+  "entry_price": 48468.57,
+  "entry_at_utc": "2026-12-22T23:15:23+00:00",
+  "current_price": 48468.57,
+  "trend": "up",
   "equity_eur": 64.88321856520888,
   "total_return_pct": -35.11678143479112,
-  "last_action": null,
-  "trade_count": 34,
+  "last_action": "buy",
+  "trade_count": 35,
   "trades": [
     {
       "type": "buy",
@@ -320,6 +320,14 @@
       "cash_after_eur": 64.88321856520888,
       "pnl_eur": 2.0104720973712986,
       "pnl_pct": 3.1976845458783107
+    },
+    {
+      "type": "buy",
+      "time_utc": "2026-12-22T23:15:23+00:00",
+      "bar_time": 1797969600000,
+      "price": 48468.57,
+      "btc_amount": 0.0013386658315937294,
+      "cash_used_eur": 64.88321856520888
     }
   ]
 }

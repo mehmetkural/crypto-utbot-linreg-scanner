@@ -1,13 +1,162 @@
 {
-  "scanned_at_utc": "2026-12-23T08:40:19+00:00",
+  "scanned_at_utc": "2026-12-23T17:09:03+00:00",
   "timeframe": "2h",
-  "symbols_scanned": 232,
+  "symbols_scanned": 224,
   "symbols_errored": 0,
-  "ut_buy_count": 0,
-  "passed_count": 0,
-  "filtered_count": 0,
-  "passed_signals": [],
-  "filtered_signals": [],
+  "ut_buy_count": 7,
+  "passed_count": 6,
+  "filtered_count": 1,
+  "passed_signals": [
+    {
+      "symbol": "NVDABUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 135.89,
+      "bar_time": 1798041600000,
+      "adx": 22.99,
+      "chop": 67.13,
+      "bb_width_pctl": 32.0,
+      "range_pct": 10.03,
+      "votes": {
+        "adx_low": false,
+        "chop_high": true,
+        "bb_squeeze": false
+      },
+      "vote_count": 1,
+      "range_high": 146.31,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "PREDICTUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 0.7202,
+      "bar_time": 1798041600000,
+      "adx": 19.12,
+      "chop": 50.52,
+      "bb_width_pctl": 24.0,
+      "range_pct": 13.76,
+      "votes": {
+        "adx_low": true,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 1,
+      "range_high": 0.7511,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "QQQBUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 672.87,
+      "bar_time": 1798041600000,
+      "adx": 30.18,
+      "chop": 63.03,
+      "bb_width_pctl": 29.0,
+      "range_pct": 2.67,
+      "votes": {
+        "adx_low": false,
+        "chop_high": true,
+        "bb_squeeze": false
+      },
+      "vote_count": 1,
+      "range_high": 682.11,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "TLMUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 0.000815,
+      "bar_time": 1798041600000,
+      "adx": 24.0,
+      "chop": 40.98,
+      "bb_width_pctl": 52.0,
+      "range_pct": 8.55,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 0.000716,
+      "breakout": true,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "TQQQBUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 52.61,
+      "bar_time": 1798041600000,
+      "adx": 32.78,
+      "chop": 58.44,
+      "bb_width_pctl": 31.0,
+      "range_pct": 9.53,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 55.14,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    },
+    {
+      "symbol": "TSMBUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 345.19,
+      "bar_time": 1798041600000,
+      "adx": 29.82,
+      "chop": 50.75,
+      "bb_width_pctl": 48.0,
+      "range_pct": 7.69,
+      "votes": {
+        "adx_low": false,
+        "chop_high": false,
+        "bb_squeeze": false
+      },
+      "vote_count": 0,
+      "range_high": 363.47,
+      "breakout": false,
+      "was_sideways": false,
+      "is_sideways": false
+    }
+  ],
+  "filtered_signals": [
+    {
+      "symbol": "ENAUSDT",
+      "ut_signal": "buy",
+      "ut_trend": "up",
+      "last_close": 0.1226,
+      "bar_time": 1798041600000,
+      "adx": 19.38,
+      "chop": 48.6,
+      "bb_width_pctl": 8.0,
+      "range_pct": 10.44,
+      "votes": {
+        "adx_low": true,
+        "chop_high": false,
+        "bb_squeeze": true
+      },
+      "vote_count": 2,
+      "range_high": 0.1274,
+      "breakout": false,
+      "was_sideways": true,
+      "is_sideways": true
+    }
+  ],
   "criteria": {
     "adx_below": 20.0,
     "chop_above": 61.8,

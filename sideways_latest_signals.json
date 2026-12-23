@@ -1,78 +1,13 @@
 {
-  "scanned_at_utc": "2026-12-23T02:03:57+00:00",
+  "scanned_at_utc": "2026-12-23T08:40:19+00:00",
   "timeframe": "2h",
   "symbols_scanned": 232,
   "symbols_errored": 0,
-  "ut_buy_count": 3,
-  "passed_count": 1,
-  "filtered_count": 2,
-  "passed_signals": [
-    {
-      "symbol": "INITUSDT",
-      "ut_signal": "buy",
-      "ut_trend": "up",
-      "last_close": 0.27086,
-      "bar_time": 1797991200000,
-      "adx": 19.19,
-      "chop": 56.39,
-      "bb_width_pctl": 29.0,
-      "range_pct": 59.01,
-      "votes": {
-        "adx_low": true,
-        "chop_high": false,
-        "bb_squeeze": false
-      },
-      "vote_count": 1,
-      "range_high": 0.36243,
-      "breakout": false,
-      "was_sideways": false,
-      "is_sideways": false
-    }
-  ],
-  "filtered_signals": [
-    {
-      "symbol": "ATUSDT",
-      "ut_signal": "buy",
-      "ut_trend": "up",
-      "last_close": 0.0447,
-      "bar_time": 1797991200000,
-      "adx": 11.16,
-      "chop": 54.12,
-      "bb_width_pctl": 12.0,
-      "range_pct": 11.96,
-      "votes": {
-        "adx_low": true,
-        "chop_high": false,
-        "bb_squeeze": true
-      },
-      "vote_count": 2,
-      "range_high": 0.0478,
-      "breakout": false,
-      "was_sideways": true,
-      "is_sideways": true
-    },
-    {
-      "symbol": "PROMUSDT",
-      "ut_signal": "buy",
-      "ut_trend": "up",
-      "last_close": 3.781,
-      "bar_time": 1797991200000,
-      "adx": 15.71,
-      "chop": 60.76,
-      "bb_width_pctl": 5.0,
-      "range_pct": 10.51,
-      "votes": {
-        "adx_low": true,
-        "chop_high": false,
-        "bb_squeeze": true
-      },
-      "vote_count": 2,
-      "range_high": 3.91,
-      "breakout": false,
-      "was_sideways": true,
-      "is_sideways": true
-    }
-  ],
+  "ut_buy_count": 0,
+  "passed_count": 0,
+  "filtered_count": 0,
+  "passed_signals": [],
+  "filtered_signals": [],
   "criteria": {
     "adx_below": 20.0,
     "chop_above": 61.8,

@@ -1,8 +1,37 @@
 {
-  "scanned_at_utc": "2026-12-23T11:21:48+00:00",
+  "scanned_at_utc": "2026-12-23T18:56:23+00:00",
   "timeframe": "4h",
-  "symbols_scanned": 237,
+  "symbols_scanned": 226,
   "symbols_errored": 0,
-  "memo_signal_count": 0,
-  "memo_signals": []
+  "memo_signal_count": 2,
+  "memo_signals": [
+    {
+      "symbol": "WBETHUSDT",
+      "memo_signal": true,
+      "macd": 5.0072945384229115,
+      "macd_signal": 4.935865452310939,
+      "crossed_up": true,
+      "above_zero": true,
+      "near_zero": true,
+      "volume": 225.072,
+      "volume_ma": 121.29216999999998,
+      "volume_above_ma": true,
+      "last_close": 1682.33,
+      "bar_time": 1798041600000
+    },
+    {
+      "symbol": "ORDIUSDT",
+      "memo_signal": true,
+      "macd": 0.002618526796699605,
+      "macd_signal": 0.00022766897301075388,
+      "crossed_up": true,
+      "above_zero": true,
+      "near_zero": true,
+      "volume": 51421.87,
+      "volume_ma": 40156.95849999999,
+      "volume_above_ma": true,
+      "last_close": 2.239,
+      "bar_time": 1798041600000
+    }
+  ]
 }

@@ -1,55 +1,12 @@
 {
-  "scanned_at_utc": "2027-01-01T18:02:08+00:00",
+  "scanned_at_utc": "2027-01-01T23:28:13+00:00",
   "timeframe": "2h",
-  "symbols_scanned": 174,
+  "symbols_scanned": 180,
   "symbols_errored": 0,
-  "ut_buy_count": 2,
-  "passed_count": 2,
+  "ut_buy_count": 0,
+  "passed_count": 0,
   "filtered_count": 0,
-  "passed_signals": [
-    {
-      "symbol": "DASHUSDT",
-      "ut_signal": "buy",
-      "ut_trend": "up",
-      "last_close": 34.72,
-      "bar_time": 1798826400000,
-      "adx": 27.13,
-      "chop": 45.25,
-      "bb_width_pctl": 73.0,
-      "range_pct": 18.27,
-      "votes": {
-        "adx_low": false,
-        "chop_high": false,
-        "bb_squeeze": false
-      },
-      "vote_count": 0,
-      "range_high": 36.98,
-      "breakout": false,
-      "was_sideways": false,
-      "is_sideways": false
-    },
-    {
-      "symbol": "MINAUSDT",
-      "ut_signal": "buy",
-      "ut_trend": "up",
-      "last_close": 0.04288,
-      "bar_time": 1798826400000,
-      "adx": 55.26,
-      "chop": 56.0,
-      "bb_width_pctl": 83.0,
-      "range_pct": 42.97,
-      "votes": {
-        "adx_low": false,
-        "chop_high": false,
-        "bb_squeeze": false
-      },
-      "vote_count": 0,
-      "range_high": 0.053,
-      "breakout": false,
-      "was_sideways": false,
-      "is_sideways": false
-    }
-  ],
+  "passed_signals": [],
   "filtered_signals": [],
   "criteria": {
     "adx_below": 20.0,
